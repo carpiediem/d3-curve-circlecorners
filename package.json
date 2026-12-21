@@ -30,7 +30,7 @@
     "eslint": "10",
     "globals": "17",
     "prettier": "3",
-    "rollup": "4",
+    "rollup": "5",
     "tape": "5"
   },
   "sideEffects": false,
